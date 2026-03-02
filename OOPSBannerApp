@@ -1,14 +1,25 @@
- /**
- * OOPSBannerApp UC1 – OOPS print
- *
- * * @author Riddhi Banik
- *
- * @version 1.0
+ package stepup;
+
+/**
+ * OOPSBannerApp UC3 – Render OOPS as Banner using String.join()
+        - using String.join() instead of +
+ * @author Riddhi
+ * @version 3.0
  */
 
 public class OOPSBannerApp {
 
     public static void main(String[] args) {
-        System.out.println("OOPS");
+        System.out.println(String.join("  **    " ,"  **  ","  **   ","   ***  "));
+        System.out.println(String.join(" *   *   " ," *   * ","  *   *  "," *    * "));
+        System.out.println(String.join("*     *  " ,"*     *","  *   *  "," **       "));
+        System.out.println(String.join("*     *  " ,"*     *","  **   ","  **  "));
+        System.out.println(String.join("*     *  " ,"*     *","  *       ","       * "));
+        System.out.println(String.join(" *   *   " ," *   * ","  *       "," *     **"));
+        System.out.println(String.join("  **    " ,"  **  ","  *       ","  ***  "));
+        
+
     }
 }
+
+
