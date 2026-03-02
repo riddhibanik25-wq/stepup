@@ -1,8 +1,9 @@
- /**
+package stepup;
+
+/**
  * OOPSBannerApp UC1 – OOPS print
  *
  * * @author Riddhi Banik
- *
  * @version 1.0
  */
 
